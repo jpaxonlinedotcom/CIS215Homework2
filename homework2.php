@@ -15,7 +15,7 @@ $sunset = date_create('2008-03-01');
 $today = new DateTime("now");
 $interval = date_diff($sunset, $today);
 echo $interval->format('%R%a days ago.');
-echo " Sad!<br /></par>";
+echo " Sad!<br /></p>";
 echo "<a href=\"https://www.versionmuseum.com/history-of/netscape-browser\">Click here to look at the Netscape Navigator interface.</a>";
 echo "</body>";
 echo "</html>";
